@@ -24,10 +24,13 @@ Authors can range from any of the following **identities**:
 
 # **System/Admin**
 While not a human entity, we do plan to instill a degree of censorship allowing our system to enact as a Global Admin that censors posts and comments when necessary.
+
 <br>
+
+---
+
 <br>
-<br>
-<br>
+
 # _**EPICS**_
 ## See Latest News/Posts
 ## Account Registration/Management
