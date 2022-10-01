@@ -27,6 +27,11 @@ While not a human entity, we do plan to instill a degree of censorship allowing 
 <br>
 <br>
 # _**EPICS**_
+## See Latest News/Posts
+## Account Registration/Management
+## Subscribe to Categories and Track Engagement
+## Speak Out and Spark Discussion 
+## Filter/Censor when Necessary
 
 | name          | about         |title                                                   |labels        |assignees|
 | --- |---|--- | --- | --- |
