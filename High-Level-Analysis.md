@@ -14,11 +14,13 @@ Browsers can range from any of the following **identities**:
 * Topic Enthusiasts
 
 ##  **Authors**
-Authors refer to out more passionate user-base who are not only interested in "browsing" but also are eagerly looking for a platform to speak out and make posts themselves under the guise of anonymity. 
+Authors refer to out more passionate user-base who are not only interested in "browsing" but also are eagerly looking for a platform to speak out and make posts themselves under the guise of anonymity. These are our user-base who yearn to be sincere and doesn't necessarily care for the posturing seen in other platforms.
 
 Authors can range from any of the following **identities**:
 * Passionate Advocates
 * Provocateur/Debaters
+* People who may have controversial takes
+* Minority Communities whose voices are relegated on regular platforms
 
 # **System/Admin**
 While not a human entity, we do plan to instill a degree of censorship allowing our system to enact as a Global Admin that censors posts and comments when necessary.
