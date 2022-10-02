@@ -71,6 +71,7 @@ All BeHonest users will be given the capability to subscribe to categories that 
 | --- |---|--- |
 | All "Browsers"  | Browser | As a browser I want BeHonest to allow me to allow me to subscribe to categories I am interested in to get a more personalized feed.<br />|''|''|
 | All "Authors"  | Author | As an Author i want BeHonest to allow me to subscribe to categories to see the latest news/posts on topics i am passionate about<br />|''|''|
+<br>
 
 ## Speak Out (Post) and Spark Discussion (comment and react)
 | User Persona          |      User        |story                                                   
