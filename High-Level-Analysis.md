@@ -39,11 +39,11 @@ While not a human entity, we do plan to instill a degree of censorship allowing 
 All our user's landing page will be populated from posts made by our user's network along with our api sources generating daily trending articles. 
 | User Persona          |      User        |story                                                   
 | --- |---|--- |
-| Market Researcher/Early Adopter  | Browser |As a Market researcher, I want BeHonest to allow me to see people's unfiltered reactions towards any new exciting product I am interested in so that I can gauge it's outlook. <br />|''|''|
-| Topic Enthusiast  | Browser |As a topic enthusiast i want to see the latest news/events that the community I am part of. <br />|''|''|
-| Lurker  | Browser |As a Lurker i want to use BeHonest as a platform to see the interesting thoughts and ideas of my local network and communities i follow<br />|''|''|
-| Passionate Advocate  | Author |As a passionate advocate i want to use BeHonest to see people’s unfiltered reactions on topics i am passionate about so that I can not only see other people's viewpoints but also share my thoughts<br />|''|''|
-| Provocateur/Debater  | Author |As a provocateur/debater I want BeHonest to allow me to see people’s beliefs and viewpoints on certain topics to spark discussion<br />|''|''|
+| Market Researcher/Early Adopter  | Browser |As a Market researcher, I want BeHonest to allow me to see people's unfiltered reactions towards any new exciting product like the iPhone 15 so that I can gauge it's outlook. <br />|''|''|
+| Topic Enthusiast  | Browser |As a topic enthusiast i want to see the latest NYC crime reports so that I can stay up to date. <br />|''|''|
+| Lurker  | Browser |As a Lurker I just want to use BeHonest as a platform to see what my friends may be thinking of or any highlights of their day.<br />|''|''|
+| Passionate Advocate  | Author |As a passionate advocate i want to use BeHonest to see people’s unfiltered reactions to the most recent election results so that I can not only see other people's viewpoints but also share my thoughts<br />|''|''|
+| Provocateur/Debater  | Author |As a provocateur/debater I want BeHonest to allow me to see people’s beliefs and viewpoints on whether pineapple on pizza is acceptable or not so that I can argue my stance.<br />|''|''|
 <br>
 
 ## Account Registration/Management
