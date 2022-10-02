@@ -36,14 +36,18 @@ While not a human entity, we do plan to instill a degree of censorship allowing 
 
 # _**EPICS**_
 ## See Latest News/Posts
-All our user's landing page will be populated from posts made by our user's network along with our api sources generating daily trending articles. 
+All our user's landing page will be populated from posts made by our user's network along with our api sources generating daily trending articles. In General Browsers will be able to be up to date on anything trending while Authors can go further and curate their own viewpoints in response. 
 | User Persona          |      User        |story                                                   
 | --- |---|--- |
 | Market Researcher/Early Adopter  | Browser |As a Market researcher, I want BeHonest to allow me to see people's unfiltered reactions towards any new exciting product like the iPhone 15 so that I can gauge it's outlook. <br />|''|''|
 | Topic Enthusiast  | Browser |As a topic enthusiast i want to see the latest NYC crime reports so that I can stay up to date. <br />|''|''|
 | Lurker  | Browser |As a Lurker I just want to use BeHonest as a platform to see what my friends may be thinking of or any highlights of their day.<br />|''|''|
+| All "Browsers"  | Browser |Generally, as a browser I want to be up to date on all things trending either from my network or the topics I follow.<br />|''|''|
 | Passionate Advocate  | Author |As a passionate advocate i want to use BeHonest to see people’s unfiltered reactions to the most recent election results so that I can not only see other people's viewpoints but also share my thoughts<br />|''|''|
 | Provocateur/Debater  | Author |As a provocateur/debater I want BeHonest to allow me to see people’s beliefs and viewpoints on whether pineapple on pizza is acceptable or not so that I can argue my stance.<br />|''|''|
+| Passionate Advocate  | Author |As a passionate advocate I want BeHonest to allow me to express my thoughts on the reconstruction project starting on January 13, 2023 at MidTown East.<br />|''|''|
+| Passionate Advocate  | Author |As a passionate advocate I want BeHonest to show NYC how bad the rat infestation has gotten.<br />|''|''|
+| All "Authors"  | Author |Generally, as an author I want to be able to voice my opinion under the guise of anonymity.<br />|''|''|
 <br>
 
 ## Account Registration/Management
@@ -63,6 +67,7 @@ All our user's landing page will be populated from posts made by our user's netw
 | User Persona          |      User        |story                                                   
 | --- |---|--- |
 | All Users  | General-User | As a user, I want to be able to expand my network by be-friending other users so that I may keep up to date on anything interesting/insightful they may post.<br />|''|''|
+| All Users  | General-User | As a user, I want to be able to be-friend other users so that I can message them to discuss anything trending that pops up on our feed.<br />|''|''|
 <br>
 
 ## Search and Subscribe to Categories
