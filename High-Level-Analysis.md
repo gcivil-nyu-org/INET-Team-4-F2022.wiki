@@ -1,4 +1,5 @@
 # High Level Context Diagram
+![Be_Honest_dia drawio](https://user-images.githubusercontent.com/59737277/194127156-95bef676-887c-4012-a63f-0aaf889f8bee.png)
 
 
 
