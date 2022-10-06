@@ -1,25 +1,25 @@
-#High Level Design
+# High Level Design
 
-##Registration and Verification
+## Registration and Verification
 
 ![Screen Shot 2022-10-05 at 5 08 23 PM](https://user-images.githubusercontent.com/90803784/194417873-1f24e270-7d15-4e9f-87f2-57236ee346f9.png)
 
-##Making a New Post
+## Making a New Post
 
 ![NewPost](https://user-images.githubusercontent.com/90803784/194417939-61953207-1b17-4b6b-8f20-00bee3ff6ea2.png)
 
-##Respond To Post
+## Respond To Post
 
 ![RespondToPost](https://user-images.githubusercontent.com/90803784/194417760-d6a6e2ca-08d9-4e39-bf93-d6b3bccb5ab2.png)
 
-##Sending a Friend Request
+## Sending a Friend Request
 
 <img width="482" alt="Screen Shot 2022-10-06 at 5 09 07 PM" src="https://user-images.githubusercontent.com/90803784/194419033-955ff80a-ea9a-4d1b-8465-872d8812dfc7.png">
 
-##Accepting a Friend Request
+## Accepting a Friend Request
 
 <img width="549" alt="Screen Shot 2022-10-06 at 5 07 32 PM" src="https://user-images.githubusercontent.com/90803784/194418909-9c10cc1d-bfab-40eb-9fd4-afb6db991079.png">
 
-##Personalized Dashboard
+## Personalized Dashboard
 
 <img width="490" alt="Screen Shot 2022-10-06 at 5 10 32 PM" src="https://user-images.githubusercontent.com/90803784/194419252-9d4da3b0-a082-40e1-881f-09b6e2dce140.png">
