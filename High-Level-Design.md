@@ -20,5 +20,6 @@
 
 <img width="549" alt="Screen Shot 2022-10-06 at 5 07 32 PM" src="https://user-images.githubusercontent.com/90803784/194418909-9c10cc1d-bfab-40eb-9fd4-afb6db991079.png">
 
+##Personalized Dashboard
 
-
+<img width="490" alt="Screen Shot 2022-10-06 at 5 10 32 PM" src="https://user-images.githubusercontent.com/90803784/194419252-9d4da3b0-a082-40e1-881f-09b6e2dce140.png">
