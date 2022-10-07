@@ -1,8 +1,12 @@
 # High Level Design
 
-## Registration and Verification
+## Registration
+![Screen Shot 2022-10-07 at 1 59 07 AM](https://user-images.githubusercontent.com/59737277/194478153-06c0bb47-10a7-4152-a383-b3a2377b8bd1.png)
 
-![Screen Shot 2022-10-05 at 5 08 23 PM](https://user-images.githubusercontent.com/90803784/194417873-1f24e270-7d15-4e9f-87f2-57236ee346f9.png)
+
+## Login
+![Screen Shot 2022-10-07 at 1 59 36 AM](https://user-images.githubusercontent.com/59737277/194478210-2ed228d3-0091-4f95-89fe-77301321d8bb.png)
+
 
 ## Making a New Post
 
