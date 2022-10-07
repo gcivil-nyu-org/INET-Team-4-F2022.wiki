@@ -25,3 +25,6 @@
 <img width="490" alt="Screen Shot 2022-10-06 at 5 10 32 PM" src="https://user-images.githubusercontent.com/90803784/194419252-9d4da3b0-a082-40e1-881f-09b6e2dce140.png">
 
 ## Deployment Diagram
+
+![Deployment Diagram](https://user-images.githubusercontent.com/73507376/194468347-e75c5f5e-2739-4610-a0e3-61a466524aec.png)
+
