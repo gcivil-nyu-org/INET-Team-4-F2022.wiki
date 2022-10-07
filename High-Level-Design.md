@@ -5,7 +5,7 @@
 
 
 ## Login
-![Screen Shot 2022-10-07 at 1 59 36 AM](https://user-images.githubusercontent.com/59737277/194478210-2ed228d3-0091-4f95-89fe-77301321d8bb.png)
+![Screen Shot 2022-10-07 at 2 05 22 AM](https://user-images.githubusercontent.com/59737277/194478909-bde2a137-4b47-4008-ae0f-d8301300bd7b.png)
 
 
 ## Making a New Post
