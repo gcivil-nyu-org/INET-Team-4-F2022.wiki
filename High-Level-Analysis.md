@@ -1,5 +1,6 @@
 # High Level Context Diagram
-![Be_Honest_dia drawio](https://user-images.githubusercontent.com/59737277/194127156-95bef676-887c-4012-a63f-0aaf889f8bee.png)
+![Be_Honest_dia drawio](https://user-images.githubusercontent.com/59737277/194474088-54640370-ae93-4e1f-9ab2-5723cc4bb5c0.png)
+
 
 
 
@@ -49,21 +50,18 @@ All our user's landing page will be populated from posts made by our user's netw
 
 ## Search and Subscribe to Categories
 All BeHonest users will be given the capability to subscribe to categories that they are interested in whether it be "Sports", "Music", "Technology", etc. This is our way of getting a more personalized feed to you and enhance user experience.
-| User Persona          |      User        |story                                                   
-| --- |---|--- |
-| All "Browsers"  | Browser | As a browser I want BeHonest to allow me to allow me to subscribe to categories I am interested in to get a more personalized feed.<br />|''|''|
-| All "Authors"  | Author | As an Author i want BeHonest to allow me to subscribe to categories to see the latest news/posts on topics i am passionate about<br />|''|''|
+| User Persona          |      Story    |                                                  
+| --- |---|
+| User | As a user I want BeHonest to allow me to allow me to subscribe to categories I am interested in to get a more personalized feed.<br />|''|''|
 <br>
 
 ## Speak Out (Post) and Spark Discussion (comment and react)
-| User Persona          |      User        |story                                                   
-| --- |---|--- |
-| Passionate Advocate  | Author | As a passionate advocate I want to use BeHonest to share my thoughts without backlash.<br />|''|''|
-| Provocateur/Debater  | Author | As a provocateur/debater I want to use BeHonest as a platform to spark discussions/debates to challenge different viewpoints.<br />|''|''|
-| Passionate Advocate  | Author | As a passionate advocate I want to use BeHonest to help spread awareness on issues I feel need adressing.<br />|''|''|
+| User Persona          |      Story       |                                               
+| --- |--- |
+| User| As a user I want to use BeHonest to share my thoughts without backlash.<br />|''|''|
 <br>
 
 ## Moderate Posts
-| User Persona          |      User        |story                                                   
-| --- |---|--- |
-| System/Admin | System | As system/admin of BeHonest i want to ensure proper amounts of censorship that will encourage a safe space for discussions and reactions.<br />|''|''|
+| User Persona          |      Story       |                                                  
+| --- |--- |
+| System/Admin | As system/admin of BeHonest i want to ensure proper amounts of censorship that will encourage a safe space for discussions and reactions.<br />|''|''|
